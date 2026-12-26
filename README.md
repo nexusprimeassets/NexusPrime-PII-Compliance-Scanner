@@ -37,8 +37,9 @@ Download `nexus_pii_scanner.py` and run immediately:
 ---
 
 ## Sample Terminal Output
+<img width="1070" height="2158" alt="17747" src="https://github.com/user-attachments/assets/91c10c4f-36ba-447d-8acf-88815fc7d93a" />
 
-    ==============================================================================
+    4==============================================================================
       NexusPrime PII Leak & Compliance Scanner
       Community Edition v1.0.0 (Diagnostic Only) | Suite ID: NPA-DPDP-GDPR-CE-2026
       Copyright (c) 2026 Nexus Prime Assets. All Rights Reserved.
